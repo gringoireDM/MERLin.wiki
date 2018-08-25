@@ -32,11 +32,11 @@ That's when the `M` of MERLin' is born.
 
 Following the idea of `Module` I started exploring different design patterns to give these inputs to modules and listen to their outputs. Delegate pattern was too limiting. Multicast delegate (then multicast closure patter) was fitting better my purposes giving me the freedom to have more delegates waiting for module outputs, but then I realised that with any variant of delegate pattern, delegates were somehow connected to the module. The handshake had to happen somewhere and the delegate had to know that the delegating object was interesting for him.
 
-Modularity is all about freedom of switching/changing/replacing modules without affecting other areas of the app, so this was killing my idea of modularity. The switch of a module would cause most likely the changes in the parts of the app where the handshake happens. 
+Modularity is all about freedom of switching/removing/replacing modules without affecting other areas of the app. The switch of a module would cause most likely the changes in the parts of the app where the handshake happens. 
 
 It's when I started thinking that for the sake of modularity the paradigm had to change from imperative to reactive. Modules had to emit events, and listeners were listening and reacting to events, no-matter-who was causing them to happen.
 
-The reactive paradigm helps to have more listeners interested in the same set of events. This means that each listener can react in different ways. One listener might log the event in console while another might send it to the analytics provider(s).
+The reactive paradigm helps to have more listeners interested in the same set of events, abstracting the listeners from the producers. This means that each listener can react in different ways. One listener might log the event in console while another might send it to the analytics provider(s).
 
 ## Router?
 
