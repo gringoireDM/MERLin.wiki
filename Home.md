@@ -24,7 +24,7 @@ Thinking out of the box for a new app architecture in HBC Digital, I started thi
 
 Can we treat our features as black boxes as well? 
 
-That's when I started thinking about modularity: A Module representing a feature, initialised with some inputs, able to give me outputs and expose a ViewController.
+That's when I started thinking about modularity: A [Module](https://github.com/gringoireDM/MERLin/wiki/Modules) representing a feature, initialised with some inputs, able to give me outputs and expose a ViewController.
 
 That's when the `M` of MERLin' is born.
 
