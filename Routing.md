@@ -14,7 +14,7 @@ We must not forget that routing is something that cannot be abstracted from the 
 
 Example: 
 
-ProductDetailPageStep.swift
+**ProductDetailPageStep.swift**
 ```swift
 import ProductDetailPageModule //In an healthy app this should be the only time where the import for this module is made
 
