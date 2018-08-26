@@ -42,3 +42,10 @@ The reactive paradigm helps to have more listeners interested in the same set of
 
 Having the idea of module in place, knowing that modules would produce events and listeners would listen to them and react, it's easy to imagine of a Routing Events Listener. It should be interested in those events that should cause the routing to another viewController, and it should transform the event to a routing step.
 
+# Special Thanks
+
+I must say that all of this was not possible without my team. They gave me trust, patience, they helped me identifying weak spots in this framework, repetitive tasks and gave me crucial feedbacks and suggestions to take MERLin' at today's state. I've been very lucky as each one of my team members if they spot a problem usually present it along with a possible solution, rather than just complain about it. This attitude made the Team Gaudì the best team I've worked with.
+
+I started MERLin' alone, I might have written most of the code but really, it's a team work.
+
+Chris La Pat, Fabio Felici, Niloy Chakraborty (in alphabetic order), thank you.
