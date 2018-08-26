@@ -1,4 +1,6 @@
-MERLin' provides an easy way to make a page deeplinkable. In fact to make that happen it is as easy as make the module conforming to the `Deeplinkable` protocol, or to the `DeeplinkContextUpdatable` protocol
+MERLin' provides an easy way to make a page deeplinkable. In fact to make that happen it is as easy as make the module conforming to the `Deeplinkable` protocol, or to the `DeeplinkContextUpdatable` protocol.
+
+There is no more work involved in deeplinks if you are using the default implementation of the Router and the ModuleManager. MERLin' will do its magic when the router is asked to route to a deeplink.
 
 `Deeplinkable`: Means that your module can be deeplinked but its content will never be updated. This means that any new deeplink that should open the same module will create a new instance of it instead of updating the current one.
 
