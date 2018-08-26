@@ -6,8 +6,8 @@ The modules will be kept alive using the Flyweight (hash consing) design pattern
 
 The Flyweight design pattern is implemented using [`LNZWeakCollection`](https://github.com/gringoireDM/LNZWeakCollection) to have Dictionaries with weak keys and strong values (or vice versa).
 
-`NSHashTable` was used at the beginning, but the release of weak references is done by this object only when the data structure requires resizing. The module was staying alive for longer than it was needed. `LNZWeakCollection` kills the dead reference almost immediately (exactly at the next usage of the instance of the data structure).
+`NSHashTable` was used at the beginning, but the release of weak references is done by this object only when the data structure requires resizing. The module was kept alive for longer than it was needed. `LNZWeakCollection` kills the dead reference almost immediately (exactly at the next usage of the instance of the data structure).
 
-The module manager cannot build modules. This duty is left to a ModuleMaking object. in this particular implementation it's the responsibility of the `ModuleRoutingStep`.
+The module manager cannot build modules. This duty is left to a ModuleMaking object wrapped in a  `ModuleRoutingStep`.
 
 When a new module is created from a `ModuleRoutingStep` (or from a Deeplink) the module manager will direct all registered events listeners to subscribe to interesting events.
