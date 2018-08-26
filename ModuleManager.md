@@ -11,3 +11,5 @@ The Flyweight design pattern is implemented using [`LNZWeakCollection`](https://
 The module manager cannot build modules. This duty is left to a ModuleMaking object wrapped in a  `ModuleRoutingStep`.
 
 When a new module is created from a `ModuleRoutingStep` (or from a Deeplink) the module manager will direct all registered events listeners to subscribe to interesting events.
+
+![](https://github.com/gringoireDM/MERLin/blob/master/MERLinDiag.png)
