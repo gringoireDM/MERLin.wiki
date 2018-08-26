@@ -63,3 +63,5 @@ public enum RoutingStepPresentationMode {
 we leave to the concrete implementation to define how to handle shortcuts the rootViewController to be used as root of the window in the app delegate.
 
 The default implementation of the routing functions will inspect the viewController stack and will try to fulfil the preferences expressed in the presentableRoutingStep. The success of this attempt depends obviously from the view stack. If you try to push a view controller while the top view controller is not an UINavigationController the router will present the new ViewController modally as fallback.
+
+The router protocol extension also provides a default behaviour for Deeplinking. 
