@@ -25,6 +25,8 @@ extension ModuleRoutingStep {
         return ModuleRoutingStep(withMaker: PDPMaker(routingContext: routingContext.rawValue, productId: id, product: product))
     }
 }
+
+//PDPMaker is an object defined within the ProductDetailPageModule
 ```
 
 The module manager will know how to use a `ModuleRoutingStep` to build a module, extract its rootViewController and return it to the router.
