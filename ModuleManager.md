@@ -1,6 +1,6 @@
 The module manager will take care of building modules and tracking living ones, keeping them alive for as long as the viewController associated with them is used.
 
-The modules will be kept alive using the Flyweight (hash consing) design pattern. A Weak dictionary will have a weak reference to the viewController associated to the module as key and a strong reference to the module itself as value. When the view controller reference becomes nil because it is no longer retained by UIKit, the module will be deallocated as well.
+The modules will be kept alive using the Flyweight (hash consing) design pattern. A Weak dictionary will have a weak reference to the viewController associated with the module as key and a strong reference to the module itself as value. When the view controller reference becomes nil because it is no longer retained by UIKit, the module will be deallocated as well.
 
 The Flyweight design pattern is implemented using [`LNZWeakCollection`](https://github.com/gringoireDM/LNZWeakCollection) to have Dictionaries with weak keys and strong values (or vice versa).
 
