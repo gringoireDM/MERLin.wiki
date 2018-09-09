@@ -1,3 +1,5 @@
+### Core Concepts
+
 1. [What and why?](https://github.com/gringoireDM/MERLin/wiki)
 2. [Modules](https://github.com/gringoireDM/MERLin/wiki/Modules)
     - [Build Context](https://github.com/gringoireDM/MERLin/wiki/Modules#build-contexts)
