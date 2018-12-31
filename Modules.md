@@ -7,7 +7,7 @@ A module in MERLin' should be a framework. The core concept of a module is the i
 
 Each Module in the app should be usable as a black box without knowing which is its particular architectural implementation.
 
-When creating a module it is necessary to create a class that acts as an interface with the outside world and exposes a `rootViewController`. This class must subclass `Module` (or a subclass of `Module`).
+When creating a module it is necessary to create a class that acts as an interface with the outside world and exposes a `rootViewController`. This class must conform `ModuleProtocol`.
 
 If user interaction is possible with a module's ViewController the module should expose the events that represent the user's actions. To do so it must conform to `EventsProducer` and expose an Observable of `EventProtocol` to events listeners. For more info about Events please visit the [Events](https://github.com/gringoireDM/MERLin/wiki/Events) and the [Listeners](https://github.com/gringoireDM/MERLin/wiki/Listeners) pages of this wiki.
 
