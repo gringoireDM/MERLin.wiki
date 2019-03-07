@@ -1,1 +1,0 @@
-![HBC Digital](https://raw.githubusercontent.com/gilt/Cleanroom/master/Assets/hbc-digital-logo.png)
