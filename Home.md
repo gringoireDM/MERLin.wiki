@@ -1,6 +1,6 @@
 ![](https://github.com/gringoireDM/MERLin/raw/master/MerlinLogo.png)
 
-MERLin' is a reactive framework that aims to simplify the adoption of an events based architectural style within an iOS app. It emphasises the concept of modularity, taking to the highest level the principle of separation of concerns. 
+MERLin' is a reactive framework that aims to simplify the adoption of an event-driven architecture within an iOS app. It emphasises the concept of modularity, promoting an easy to implement communication channel to deliver events from producers to listeners.
 
 MERLin' uses RxSwift to power the chosen messaging design pattern which is Publish-subscribe.
 
@@ -8,15 +8,9 @@ With high modularity comes high testability, control over dependencies and a low
 
 # Why MERLin'?
 
-When a greenfield app is started, the analysis of its complexity drives the team to choose one, among the many possible architectural design pattern to build each feature. Consistency, at that point, is important and while the development continues, you might find your choice an overkill for some features, or not good enough for more complex ones. 
+When a greenfield app is started, the analysis of its complexity drives the team to choose one, among the many possible architectural design pattern to build each feature. Being consistent, when development continues, your choice might result overengineered for some feature, or not good enough for more complex ones.
 
-I've seen apps built in VIPER where presenters were simply proxying the interactors. In fact, the presenter didn't have much to do given the low feature's complexity. I also saw MVVM applications where the ViewModel was doing too much... What's the tradeoff? 
-
-How do you choose an architecture that takes into account not the overall app complexity, but the complexity of any single feature? 
-
-Asking myself this questions I found that the answer is: you can't. 
-
-If your app is simple enough you might find common ground among features and be able to happily build them following the same architectural design pattern. Unfortunately, in real life if you choose VIPER soon or later you'll get a couple of features were presenter and interactor are not really needed.
+It's quite common to see apps built in VIPER where presenters are simply proxying the interactors. It's also common to see MVVM applications where the ViewModel is doing too much. Having each feature contained in a module, architectural choices might vary. They are developed in isolation and the architecture can be tailored for the complexity of the specific feature. MERLin is what makes possible to mix and match these modules like Lego bricks taking advantage of the loose coupling typical of an event-driven architecture, but without compromising type safety.
 
 ## Why Modules
 
