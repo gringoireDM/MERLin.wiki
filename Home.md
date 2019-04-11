@@ -15,7 +15,7 @@ Any module can be a producer of events of a specific type and it must be context
 
 ## Events
 
-An event is a message sent by a system to notify of a change happened in its domain. They are named and unique within the same system domain and can have payloads describing the change that happened in the domain.
+An [Event](https://github.com/gringoireDM/MERLin/wiki/Events) is a message sent by a system to notify of a change happened in its domain. They are named and unique within the same system domain and can have payloads describing the change that happened in the domain.
 
 Different systems offering the same service will emit the same events.
 
@@ -25,13 +25,13 @@ In MERLin, events are enums conforming the `EventProtocol` protocol.
 
 ## Router
 
-Some events might cause routing to another module of the app. The router is the object that makes the connection possible in terms of UI.
+Some events might cause routing to another module of the app. The [Router](https://github.com/gringoireDM/MERLin/wiki/Routing) is the object that makes the connection possible in terms of UI.
 
 ## Listeners
 
 In an event-driven architecture, events consumer are listening for events coming from events producers.
 
-In MERLin an events consumer is called Events Listener.
+In MERLin an events consumer is called [Events Listener](https://github.com/gringoireDM/MERLin/wiki/Listeners).
 
 An events listener reacts to a module’s events; It can listen to specific types of events, or to any event.
 Some events listener can produce routing, in that case, we will call them Routing Events Listeners. These special listeners have a router to make routing to new modules possible.
