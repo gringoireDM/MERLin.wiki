@@ -44,4 +44,4 @@ I must say that all of this was not possible without my team. They gave me trust
 
 I started MERLin' alone, I might have written most of the code but really, it's teamwork.
 
-Chris La Pat, Fabio Felici, Niloy Chakraborty (in alphabetic order), thank you.
+Chris La Pat, Fabio Felici, Nikita Korchagin, Niloy Chakraborty (in alphabetic order), thank you.
