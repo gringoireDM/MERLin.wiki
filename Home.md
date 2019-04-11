@@ -2,11 +2,7 @@
 
 MERLin' is a reactive framework that aims to simplify the adoption of an event-driven architecture within an iOS app. It emphasises the concept of modularity, promoting an easy to implement communication channel to deliver events from producers to listeners.
 
-MERLin' uses RxSwift to power the chosen messaging design pattern which is Publish-subscribe.
-
-With high modularity comes high testability, control over dependencies and a lower build time.
-
-# Why MERLin'?
+# Why?
 
 When a greenfield app is started, the analysis of its complexity drives the team to choose one, among the many possible architectural design pattern to build each feature. Being consistent, when development continues, your choice might result overengineered for some feature, or not good enough for more complex ones.
 
