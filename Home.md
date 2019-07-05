@@ -4,9 +4,11 @@ MERLin' is a reactive framework that aims to simplify the adoption of an event-d
 
 # Why?
 
-When a greenfield app is started, the analysis of its complexity drives the team to choose one, among the many possible architectural design pattern to build each feature. Being consistent, when development continues, your choice might result overengineered for some feature, or not good enough for more complex ones.
+If you are not new to iOS development, you know how important is to correctly decouple app components for testability and overall flexibility. Each feature should work independently from the others. Ideally, each feature should be easily replaceable with another component providing the same functionality. To achieve this result we embrace protocol oriented development and dependency injection. Most importantly, we formally structure our apps following well-known architectural design patterns.
 
-It's quite common to see apps built in VIPER where presenters are simply proxying the interactors. It's also common to see MVVM applications where the ViewModel is doing too much. Having each feature contained in a module, architectural choices might vary. They are developed in isolation and the architecture can be tailored for the complexity of the specific feature. MERLin is what makes possible to mix and match these modules like Lego bricks taking advantage of the loose coupling typical of an event-driven architecture, but without compromising type safety.
+In an events-driven architecture it is important to have a solid events structure and a solid event dispatch mechanism. In iOS, unfortunately, none of this is available out-of-the-box. The only out-of-the-box events dispatch mechanism available to devs is the NotificationCenter that lacks in type safety and events are basically strings.
+
+MERLin uses RxSwift to establish a communication channel between producers and listeners.
 
 ## Modules
 
